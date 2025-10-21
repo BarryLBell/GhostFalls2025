@@ -1,0 +1,7 @@
+python
+side=int(8)
+area=side * side
+fish = ("tuna")
+animal = fish
+result=f"{side}"
+print (result)
